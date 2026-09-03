@@ -1,4 +1,4 @@
-# ✨ Catatan Keuangan "mutiareuu" 🧸💰
+# ✨ Catatan Keuangan by mutiareuu 🧸💰
 
 > Aplikasi web mini pencatatan keuangan harian yang estetik, ramah anabul & keluarga, serta dirancang khusus dengan tema **"Cewek Bumi"** agar semakin semangat menabung! 🤎🌱
 
