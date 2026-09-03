@@ -5,7 +5,7 @@
 ---
 
 ## 💡 Prompt / Ide Pembuatan Awal
-> *"Aku itu ceritanya mau mencatat pengeluaran aku setiap harinya, buat ngeliat apakah budget aku per bulan itu cukup untuk aku, anabul, dan keluargaku atau malah kurang. nah kamu bisa gak buatin aku di html buku catatan keuangan, ada nomor, tanggal, kategori (anabul, transportasi, makan, lainnya, skincare, dll), jumlah pengeluaran, tempat pembelian. kamu buatkan spreadsheet nya yang lucu, unik, enak dipandang, dan pastinya bikin nagih buat aku mencatat pengeluaran setiap harinya. oh iya tambahin juga dong kayak quotes per bulan nya tentang “hemat”. kamu buatin dari bulan september 2026 - desember 2026. collor pallate nya yang “cewek bumi”, font nya yang lucu, emoticon nya yang lucu. kasih kayak emboss nama aku dong “mutiareuu” yang lucu ya. oh iya selain pengeluaran bikin juga pemasukan, dibikin atas bawah atau sampingan? bebas gimana bagusnya menurut kamu. pemasukan juga ada isinya sama kayak pengeluaran ya.*
+> *"aku itu ceritanya mau mencatat pengeluaran aku setiap harinya, buat ngeliat apakah budget aku per bulan itu cukup untuk aku, anabul, dan keluargaku atau malah kurang. nah kamu bisa gak buatin aku html dengan tools canvas buku catatan keuangan dilengkapi dengan  nomor, tanggal, kategori (anabul, transportasi, makan, lainnya, skincare, dll), jumlah pengeluaran, tempat pembelian. kamu buatkan html nya yang lucu, unik, enak dipandang, dan pastinya bikin nagih buat aku mencatat pengeluaran setiap harinya. oh iya tambahin juga dong kayak quotes per bulan nya tentang “hemat”. kamu buatin dari bulan januari 2026 - desember 2026. collor pallate nya yang “cewek bumi”, font nya yang lucu, emoticon nya yang lucu. kasih kayak emboss nama aku dong “mutiareuu” yang lucu ya. oh iya selain pengeluaran bikin juga pemasukan, dibikin atas bawah atau sampingan? bebas gimana bagusnya menurut kamu. pemasukan juga ada isinya sama kayak pengeluaran ya.*
 >
 > *Oh iya pastikan aku bisa melihat nya kembali esok hari, jadi si website ini bisa menyimpan data-datanya dan ada tombol “simpan” untuk save atau “hapus” untuk menghapus. Jadi kalo udah di save tuh datanya gak ilang, 1 menit kemudian di buka lagi tuh tetep masih ada, gak ilang."*
 
@@ -27,12 +27,6 @@ Supaya aplikasi catatan keuangan ini makin canggih dan fungsional di masa depan,
 * **Target Tabungan (*Savings Goal*)**: Fitur progres bar visual untuk memantau target menabung liburan atau belanja kebutuhan anabul.
 * **Mode Gelap (*Dark Mode*)**: Opsi tema malam dengan nuansa cokelat gelap yang tetap estetik untuk mata.
 
----
-
-## 🛠️ Teknologi yang Digunakan
-* **HTML5 & CSS3** (Custom Properties, Flexbox, Shadow Effects)
-* **JavaScript (Vanilla)** untuk logika perhitungan total otomatis dan `localStorage`
-* **Google Fonts (Nunito)** untuk tampilan *font* yang bulat dan ramah dibaca
 
 ---
 *Dibuat dengan penuh cinta dan semangat menabung demi anabul 🐾✨*
